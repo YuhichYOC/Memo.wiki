@@ -1,0 +1,47 @@
+Option Explicit
+
+'
+' 選択中の Range 内で列繰り返しになっている値を削除
+'
+Public Sub RangeRemoveRepeatValueWithBelow(ByVal arg As Range)
+
+  Dim c As Integer
+  c = arg.Columns.count
+  Dim r As Integer
+  r = arg.Rows.count
+  Dim sx As Integer
+  sx = arg.Column
+  Dim sy As Integer
+  sy = arg.Row
+  Dim i As Integer
+  Dim j As Integer
+  For i = (sy + r) - 1 To sy Step -1
+    For j = (sx + c) - 1 To sx Step -1
+      Call RemoveRepeatValueWithBelow(i, j)
+    Next j
+  Next i
+
+End Sub
+
+'
+' 以下２つの値が同じであれば、値２をブランクにする
+' 値１ : 引数 1 ( 行 ) - 1, 引数 2 ( 列 ) のセル
+' 値２ : 引数 1 ( 行 ), 引数 2 ( 列 ) のセル
+'
+Private Sub RemoveRepeatValueWithBelow(ByVal r As Integer, ByVal c As Integer)
+
+  If (r <= 1) Then
+    Exit Sub
+  End If
+
+  If (ActiveSheet.Cells(r, c).Value = "") Then
+  Else
+    If (ActiveSheet.Cells(r - 1, c).Value = "") Then
+    Else
+      If (ActiveSheet.Cells(r, c).Value = ActiveSheet.Cells(r - 1, c)) Then
+        ActiveSheet.Cells(r, c).Value = ""
+      End If
+    End If
+  End If
+
+End Sub
