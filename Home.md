@@ -5,3 +5,6 @@ test at 2018-11-22
 [Range 内のセルを列挙するクラス](https://github.com/YuhichYOC/Memo/wiki/RangeEnumerator)  
 [シートを列挙するクラス](https://github.com/YuhichYOC/Memo/wiki/SheetEnumerator)  
 [右にはみ出た文字列を非表示にする⇔再表示する](https://github.com/YuhichYOC/Memo/wiki/RCut)  
+## レイアウト
+[右方向空白セルを値のコピーで埋める⇔値のコピーを削除](https://github.com/YuhichYOC/Memo/wiki/HRepeater)  
+[下方向空白セルを値のコピーで埋める⇔値のコピーを削除](https://github.com/YuhichYOC/Memo/wiki/VRepeater)  
