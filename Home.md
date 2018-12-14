@@ -12,5 +12,7 @@ test at 2018-11-22
 [下方向の同じ値を強調表示](https://github.com/YuhichYOC/Memo/wiki/VHighLight)  
 ## 部品
 [Grep](https://github.com/YuhichYOC/Memo/wiki/Grep)  
+[ファイル読み込み](https://github.com/YuhichYOC/Memo/wiki/TextFileReader)  
 ## 例
 [Grep 使用例](https://github.com/YuhichYOC/Memo/wiki/Grep-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
+[TextFileReader 使用例](https://github.com/YuhichYOC/Memo/wiki/TextFileReader-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
