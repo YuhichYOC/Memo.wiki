@@ -16,15 +16,15 @@ SonarQube 用の MySQL スキーマ・ユーザーを作成
 
 ## 1. SonarQube サーバー・Scanner・c/c++ 用プラグイン入手
 1-1. SonarQube サーバー, Download ボタンから先に進む  
-![](https://imgur.com/uhR1zLo)  
-![](https://imgur.com/i9VmWQF)  
+![](https://i.imgur.com/uhR1zLo.png)  
+![](https://i.imgur.com/i9VmWQF.png)  
   
 1-2. c/c++ 用プラグインは GitHub より入手  
-![](https://imgur.com/wwQjpNU)  
-![](https://imgur.com/erOPm7C)  
+![](https://i.imgur.com/wwQjpNU.png)  
+![](https://i.imgur.com/erOPm7C.png)  
   
 1-3. Scanner は以下のページより入手  
-![](https://imgur.com/borTthB)  
+![](https://i.imgur.com/borTthB.png)  
 
 ***
 
@@ -32,14 +32,14 @@ SonarQube 用の MySQL スキーマ・ユーザーを作成
 2-1. 手順 1-1 でダウンロードした SonarQube サーバーを任意のディレクトリに解凍  
 2-2. SonarQube サーバー → MySQL へ接続するためユーザー名・パスワード・接続文字列を properties ファイルに記述  
 サーバーの properties ファイルは以下の場所に存在する  
-![](https://imgur.com/T0pkzP5)  
+![](https://i.imgur.com/T0pkzP5.png)  
 修正前  
-![](https://imgur.com/jrHjEfa)  
+![](https://i.imgur.com/jrHjEfa.png)  
 修正後  
-![](https://imgur.com/3M4pVJ9)  
+![](https://i.imgur.com/3M4pVJ9.png)  
 2-3. プラグインの配置  
 手順 1-2 でダウンロードした c/c++ 用プラグインを以下のディレクトリに配置  
-![](https://imgur.com/Wh7aZXE)  
+![](https://i.imgur.com/Wh7aZXE.png)  
 2-4. 手順 1-3 でダウンロードした Scanner を任意のディレクトリに解凍  
 .profile もしくは .bashrc ファイルを修正し /bin ディレクトリのパスを通す  
 
@@ -48,11 +48,11 @@ SonarQube 用の MySQL スキーマ・ユーザーを作成
 ## 3. SonarQube サーバーの起動
 起動確認を行う  
 9000 番ポートに Web ブラウザでアクセスすると SonarQube が用意したページを閲覧できる  
-![](https://imgur.com/uSGDsx3)  
-![](https://imgur.com/BaAko3x)  
-![](https://imgur.com/j4p6354)  
+![](https://i.imgur.com/uSGDsx3.png)  
+![](https://i.imgur.com/BaAko3x.png)  
+![](https://i.imgur.com/j4p6354.png)  
 MySQL への接続に失敗していると、トップページの一番下に黄色背景の警告メッセージが表示される  
-![](https://imgur.com/u8Lk0xS)  
+![](https://i.imgur.com/u8Lk0xS.png)  
 
 ***
 
@@ -60,34 +60,34 @@ MySQL への接続に失敗していると、トップページの一番下に�
 解析対象のソースを格納するためのプロジェクトを新規作成する  
 管理者ログインを行う  
 ユーザー名・パスワードは、初期設定で admin / admin となっている  
-![](https://imgur.com/lZWmGSE)  
+![](https://i.imgur.com/lZWmGSE.png)  
 最初のプロジェクトは以下の画面中央のボタンより作成できる  
-![](https://imgur.com/seys5v0)  
+![](https://i.imgur.com/seys5v0.png)  
 プロジェクトの作成には Project Key, Display Name, Token の作成が必要  
 Project Key, Display Name の設定  
-![](https://imgur.com/ntf1fRz)  
+![](https://i.imgur.com/ntf1fRz.png)  
 Token の発行画面  
-![](https://imgur.com/N8Whgbo)  
-![](https://imgur.com/AuNY2GQ)  
-![](https://imgur.com/0fl1M4c)  
-![](https://imgur.com/kJE3Eqk)  
+![](https://i.imgur.com/N8Whgbo.png)  
+![](https://i.imgur.com/AuNY2GQ.png)  
+![](https://i.imgur.com/0fl1M4c.png)  
+![](https://i.imgur.com/kJE3Eqk.png)  
 
 ***
 
 ## 5. Scanner 実行の準備
 解析対象のソースコードを保管しているディレクトリに sonar-project.properties ファイルを作成  
-![](https://imgur.com/iBMS42b)  
+![](https://i.imgur.com/iBMS42b.png)  
 
 ***
 
 ## 6. Scanner 実行
 手順 5 で sonar-project.properties ファイルを作成したディレクトリで sonar-scanner コマンドを実行  
-![](https://imgur.com/dQrnfmY)  
+![](https://i.imgur.com/dQrnfmY.png)  
 
 ***
 
 ## 出力 : Web ブラウザで解析結果を参照
-![](https://imgur.com/plSwjCQ)  
-![](https://imgur.com/Aj97L4f)  
-![](https://imgur.com/4s4EXZH)  
-![](https://imgur.com/zXnPQHV)  
+![](https://i.imgur.com/plSwjCQ.png)  
+![](https://i.imgur.com/Aj97L4f.png)  
+![](https://i.imgur.com/4s4EXZH.png)  
+![](https://i.imgur.com/zXnPQHV.png)  
