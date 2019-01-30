@@ -1,6 +1,6 @@
 ## 目次
 ### SonarQube
-[SonarQube インストール](https://github.com/YuhichYOC/Memo/wiki/SonarQube)  
+[SonarQube インストール](https://github.com/YuhichYOC/Memo/wiki/SonarQube-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%83%A1%E3%83%A2)  
 ### Excel VBA
 #### 基本
 [Range 内セルの座標を管理するクラス](https://github.com/YuhichYOC/Memo/wiki/FocusCoordinates)  
