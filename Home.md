@@ -1,6 +1,9 @@
 ## 目次
 ### SonarQube
 [SonarQube インストール](https://github.com/YuhichYOC/Memo/wiki/SonarQube-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%83%A1%E3%83%A2)  
+### javascript
+[算数オブジェクト・Ajax](https://github.com/YuhichYOC/Memo/wiki/javascript-%E3%81%AE%E8%A9%A6%E3%81%97%E6%9B%B8%E3%81%8D)  
+[ローカルのテキストファイルを読み込む](https://github.com/YuhichYOC/Memo/wiki/javascript-%E8%A9%A62)  
 ### Excel VBA
 #### 基本
 [Range 内セルの座標を管理するクラス](https://github.com/YuhichYOC/Memo/wiki/FocusCoordinates)  
