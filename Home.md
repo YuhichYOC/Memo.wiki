@@ -1,18 +1,20 @@
-test at 2018-11-22
-# Excel VBA
-## 基本
+## 目次
+### SonarQube
+
+### Excel VBA
+#### 基本
 [Range 内セルの座標を管理するクラス](https://github.com/YuhichYOC/Memo/wiki/FocusCoordinates)  
 [Range 内のセルを列挙するクラス](https://github.com/YuhichYOC/Memo/wiki/RangeEnumerator)  
 [シートを列挙するクラス](https://github.com/YuhichYOC/Memo/wiki/SheetEnumerator)  
 [右にはみ出た文字列を非表示にする⇔再表示する](https://github.com/YuhichYOC/Memo/wiki/RCut)  
-## レイアウト
+#### レイアウト
 [右方向空白セルを値のコピーで埋める⇔値のコピーを削除](https://github.com/YuhichYOC/Memo/wiki/HRepeater)  
 [下方向空白セルを値のコピーで埋める⇔値のコピーを削除](https://github.com/YuhichYOC/Memo/wiki/VRepeater)  
 [右方向の同じ値を強調表示](https://github.com/YuhichYOC/Memo/wiki/HHighLight)  
 [下方向の同じ値を強調表示](https://github.com/YuhichYOC/Memo/wiki/VHighLight)  
-## 部品
+#### 部品
 [Grep](https://github.com/YuhichYOC/Memo/wiki/Grep)  
 [ファイル読み込み](https://github.com/YuhichYOC/Memo/wiki/TextFileReader)  
-## 例
+#### 例
 [Grep 使用例](https://github.com/YuhichYOC/Memo/wiki/Grep-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
 [TextFileReader 使用例](https://github.com/YuhichYOC/Memo/wiki/TextFileReader-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
