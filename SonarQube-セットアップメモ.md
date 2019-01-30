@@ -89,6 +89,8 @@ Token の発行画面
 
 ## 出力 : Web ブラウザで解析結果を参照
 ![](https://i.imgur.com/plSwjCQ.png)  
+ほとんどの解析結果は出力されていない  
 ![](https://i.imgur.com/Aj97L4f.png)  
 ![](https://i.imgur.com/4s4EXZH.png)  
+循環的複雑度の統計が取れていることを確認できる  
 ![](https://i.imgur.com/zXnPQHV.png)  
