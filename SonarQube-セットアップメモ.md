@@ -17,6 +17,7 @@ SonarQube 用の MySQL スキーマ・ユーザーを作成
 ## 1. SonarQube サーバー・Scanner・c/c++ 用プラグイン入手
 1-1. SonarQube サーバー, Download ボタンから先に進む  
 ![](https://i.imgur.com/uhR1zLo.png)  
+Community Edition 7.6 を選択  
 ![](https://i.imgur.com/i9VmWQF.png)  
   
 1-2. c/c++ 用プラグインは GitHub より入手  
