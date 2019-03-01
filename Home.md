@@ -21,3 +21,6 @@
 #### 例
 [Grep 使用例](https://github.com/YuhichYOC/Memo/wiki/Grep-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
 [TextFileReader 使用例](https://github.com/YuhichYOC/Memo/wiki/TextFileReader-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
+#### メモ書き
+[1](https://github.com/YuhichYOC/Memo/wiki/memo-20190228-take01)
+[2](https://github.com/YuhichYOC/Memo/wiki/memo-20190301-take01)
