@@ -29,3 +29,4 @@
 [9](https://github.com/YuhichYOC/Memo/wiki/memo-20190311-take02)  
 [10](https://github.com/YuhichYOC/Memo/wiki/memo-20190311-take03)  
 [11](https://github.com/YuhichYOC/Memo/wiki/memo-20190312-take01)  
+[12](https://github.com/YuhichYOC/Memo/wiki/memo-20190312-take04)  
