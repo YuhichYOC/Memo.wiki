@@ -23,6 +23,7 @@ typedef struct _fi {
     void (* set)(struct _fi *, char *);
     struct _fi * (* within)(struct _fi *, char, char *);
     struct _fi * (* next)(struct _fi *, char);
+    struct _fi * (* tail)(struct _fi *, char);
     struct _fi * (* skip)(struct _fi *, int);
     int (* getStartIndex)(struct _fi *);
     int (* getEndIndex)(struct _fi *);
@@ -77,6 +78,20 @@ FindIndex * fi_next(FindIndex * fi, char target) {
     return fi;
 }
 
+FindIndex * fi_tail(FindIndex * fi, char target) {
+    for (int i = fi->size; fi->end < i; --i) {
+        if (target == fi->arg[i]) {
+            if (0 == fi->start) {
+                fi->start = i;
+            }
+            fi->end = i;
+            return fi;
+        }
+    }
+    fi->end = fi->size - 1;
+    return fi;
+}
+
 FindIndex * fi_skip(FindIndex * fi, int s) {
     fi->end += s;
     return fi;
@@ -94,10 +109,11 @@ void fi_dispose(FindIndex * fi) {
     free(fi);
 }
 
-FindIndex * fi_init(FindIndex * fi) {
+FindIndex * FindIndex_init(FindIndex * fi) {
     fi->set = fi_set;
     fi->within = fi_within;
     fi->next = fi_next;
+    fi->tail = fi_tail;
     fi->skip = fi_skip;
     fi->getStartIndex = fi_getStartIndex;
     fi->getEndIndex = fi_getEndIndex;
