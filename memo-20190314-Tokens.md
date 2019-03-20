@@ -33,7 +33,7 @@ typedef struct _t {
     void (* dispose)(struct _t *);
 } Tokens;
 
-Tokens * t_init(Tokens *);
+Tokens * Tokens_init(Tokens *);
 ```
 #### Tokens.c  
 ```c
@@ -94,7 +94,7 @@ void t_dispose(Tokens * t) {
     free(t);
 }
 
-Tokens * t_init(Tokens * t) {
+Tokens * Tokens_init(Tokens * t) {
     t->c = 0;
     t->setRowSize = t_setRowSize;
     t->scan = t_scan;
@@ -104,6 +104,9 @@ Tokens * t_init(Tokens * t) {
     t->dispose = t_dispose;
     return t;
 }
+
+
+/*  ------- Private Methods -------  */
 
 int extend(Tokens * t) {
     if (0 == t->c) {
@@ -120,18 +123,17 @@ int extend(Tokens * t) {
 
 int seek(Tokens * t) {
     FindIndex * f_n = (FindIndex *)malloc(sizeof(FindIndex));
-    f_n = fi_init(f_n);
+    f_n = FindIndex_init(f_n);
     f_n->set(f_n, t->in);
     f_n = f_n->next(f_n, ',');
-    if (0 <= f_n->end) {
-        int p_n = f_n->end;
+    int i = f_n->end;
+    if (0 <= i) {
         f_n->dispose(f_n);
-        return p_n;
     }
-    f_n->set(f_n, t->in);
-    f_n = f_n->tail(f_n, ',');
-    int p_t = f_n->end;
-    f_n->dispose(f_n);
-    return p_t;
+    else {
+        i = f_n->tail(f_n, ',');
+        f_n->dispose(f_n);
+    }
+    return i;
 }
 ```
