@@ -21,7 +21,7 @@ typedef struct _fi {
     int start;
     int end;
     void (* set)(struct _fi *, char *);
-    struct _fi * (* without)(struct _fi *, char, char);
+    struct _fi * (* within)(struct _fi *, char, char *);
     struct _fi * (* next)(struct _fi *, char);
     struct _fi * (* skip)(struct _fi *, int);
     int (* getStartIndex)(struct _fi *);
@@ -29,11 +29,13 @@ typedef struct _fi {
     void (* dispose)(struct _fi *);
 } FindIndex;
 
-FindIndex * fi_init(FindIndex *);
+FindIndex * FindIndex_init(FindIndex *);
 ```
 #### FindIndex.c  
 ```c
 #include "FindIndex.h"
+
+bool find(char, char *);
 
 void fi_set(FindIndex * fi, char * value) {
     fi->arg = value;
@@ -42,7 +44,7 @@ void fi_set(FindIndex * fi, char * value) {
     fi->end = 0;
 }
 
-FindIndex * fi_without(FindIndex * fi, char target, char exclude) {
+FindIndex * fi_within(FindIndex * fi, char target, char * exclude) {
     for (int i = fi->end; fi->size > i; ++i) {
         if (target == fi->arg[i]) {
             if (0 == fi->start) {
@@ -51,7 +53,7 @@ FindIndex * fi_without(FindIndex * fi, char target, char exclude) {
             fi->end += i - fi->end;
             return fi;
         }
-        else if (exclude != fi->arg[i]) {
+        else if (!find(target, exclude)) {
             break;
         }
     }
@@ -94,12 +96,25 @@ void fi_dispose(FindIndex * fi) {
 
 FindIndex * fi_init(FindIndex * fi) {
     fi->set = fi_set;
-    fi->without = fi_without;
+    fi->within = fi_within;
     fi->next = fi_next;
     fi->skip = fi_skip;
     fi->getStartIndex = fi_getStartIndex;
     fi->getEndIndex = fi_getEndIndex;
     fi->dispose = fi_dispose;
     return fi;
+}
+
+
+/*  ------- Private Methods -------  */
+
+bool find(char target, char * exclude) {
+    int l = strlen(exclude);
+    for (int i = 0; l > i; ++i) {
+        if (exclude[i] == target) {
+            return true;
+        }
+    }
+    return false;
 }
 ```
