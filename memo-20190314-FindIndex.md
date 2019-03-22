@@ -15,122 +15,120 @@
 #include <string.h>
 #endif /* INCLUDE_STRING_H */
 
-typedef struct _fi {
-    char * arg;
-    int size;
-    int start;
-    int end;
-    void (* set)(struct _fi *, char *);
-    struct _fi * (* within)(struct _fi *, char, char *);
-    struct _fi * (* next)(struct _fi *, char);
-    struct _fi * (* tail)(struct _fi *, char);
-    struct _fi * (* skip)(struct _fi *, int);
-    int (* getStartIndex)(struct _fi *);
-    int (* getEndIndex)(struct _fi *);
-    void (* dispose)(struct _fi *);
-} FindIndex;
 
-FindIndex * FindIndex_init(FindIndex *);
-```
-#### FindIndex.c  
-```c
-#include "FindIndex.h"
 
-bool find(char, char *);
+typedef struct _char_at {
+	char * arg;
+	int size;
+	int start;
+	int end;
+	void (* set)(struct _char_at *, char *);
+	struct _char_at * (* with)(struct _char_at *, char, char *);
+	struct _char_at * (* next)(struct _char_at *, char);
+	struct _char_at * (* tail)(struct _char_at *, char);
+	struct _char_at * (* skip)(struct _char_at *, int);
+	int (* getStart)(struct _char_at *);
+	int (* getEnd)(struct _char_at *);
+	void (* dispose)(struct _char_at *);
+} Char_At;
 
-void fi_set(FindIndex * fi, char * value) {
-    fi->arg = value;
-    fi->size = strlen(value);
-    fi->start = 0;
-    fi->end = 0;
+Char_At * Char_At_init(Char_At *);
+
+
+
+
+int char_at_find(char, char *);
+
+void char_at_set(Char_At * c, char * value) {
+	c->arg = value;
+	c->size = strlen(value);
+	c->start = 0;
+	c->end = 0;
 }
 
-FindIndex * fi_within(FindIndex * fi, char target, char * exclude) {
-    for (int i = fi->end; fi->size > i; ++i) {
-        if (target == fi->arg[i]) {
-            if (0 == fi->start) {
-                fi->start = i;
-            }
-            fi->end += i - fi->end;
-            return fi;
-        }
-        else if (!find(target, exclude)) {
-            break;
-        }
-    }
-    fi->start = -1;
-    fi->end = -1;
-    return fi;
+Char_At * char_at_with(Char_At * c, char target, char * exclude) {
+	for (int i = c->end; c->size > i; ++i) {
+		if (target == c->arg[i]) {
+			if (0 == c->start) {
+				c->start = i;
+			}
+			c->end += i - c->end;
+			return c;
+		}
+		else if (0 <= char_at_find(target, exclude)) {
+			break;
+		}
+	}
+	c->start = -1;
+	c->end = -1;
+	return c;
 }
 
-FindIndex * fi_next(FindIndex * fi, char target) {
-    for (int i = fi->end; fi->size > i; ++i) {
-        if (target == fi->arg[i]) {
-            if (0 == fi->start) {
-                fi->start = i;
-            }
-            fi->end += i - fi->end;
-            return fi;
-        }
-    }
-    fi->start = -1;
-    fi->end = -1;
-    return fi;
+Char_At * char_at_next(Char_At * c, char target) {
+	for (int i = c->end; c->size > i; ++i) {
+		if (target == c->arg[i]) {
+			if (0 == c->start) {
+				c->start = i;
+			}
+			c->end += i - c->end;
+			return c;
+		}
+	}
+	c->start = -1;
+	c->end = -1;
+	return c;
 }
 
-FindIndex * fi_tail(FindIndex * fi, char target) {
-    for (int i = fi->size; fi->end < i; --i) {
-        if (target == fi->arg[i]) {
-            if (0 == fi->start) {
-                fi->start = i;
-            }
-            fi->end = i;
-            return fi;
-        }
-    }
-    fi->end = fi->size - 1;
-    return fi;
+Char_At * char_at_tail(Char_At * c, char target) {
+	for (int i = c->size; c->end < i; --i) {
+		if (target == c->arg[i]) {
+			if (0 == c->start) {
+				c->start = i;
+			}
+			c->end = i;
+			return c;
+		}
+	}
+	c->end = c->size - 1;
+	return c;
 }
 
-FindIndex * fi_skip(FindIndex * fi, int s) {
-    fi->end += s;
-    return fi;
+Char_At * char_at_skip(Char_At * c, int s) {
+	c->end += s;
+	return c;
 }
 
-int fi_getStartIndex(FindIndex * fi) {
-    return fi->start;
+int char_at_getStart(Char_At * c) {
+	return c->start;
 }
 
-int fi_getEndIndex(FindIndex * fi) {
-    return fi->end;
+int char_at_getEnd(Char_At * c) {
+	return c->end;
 }
 
-void fi_dispose(FindIndex * fi) {
-    free(fi);
+void char_at_dispose(Char_At * c) {
+	free(c);
 }
 
-FindIndex * FindIndex_init(FindIndex * fi) {
-    fi->set = fi_set;
-    fi->within = fi_within;
-    fi->next = fi_next;
-    fi->tail = fi_tail;
-    fi->skip = fi_skip;
-    fi->getStartIndex = fi_getStartIndex;
-    fi->getEndIndex = fi_getEndIndex;
-    fi->dispose = fi_dispose;
-    return fi;
+Char_At * Char_At_init(Char_At * c) {
+	c->set = char_at_set;
+	c->with = char_at_with;
+	c->next = char_at_next;
+	c->tail = char_at_tail;
+	c->skip = char_at_skip;
+	c->getStart = char_at_getStart;
+	c->getEnd = char_at_getEnd;
+	c->dispose = char_at_dispose;
+	return c;
 }
 
-
-/*  ------- Private Methods -------  */
-
-bool find(char target, char * exclude) {
-    int l = strlen(exclude);
-    for (int i = 0; l > i; ++i) {
-        if (exclude[i] == target) {
-            return true;
-        }
-    }
-    return false;
+int char_at_find(char target, char * exclude) {
+	int l = strlen(exclude);
+	for (int i = 0; l > i; ++i) {
+		if (exclude[i] == target) {
+			return i;
+		}
+	}
+	return -1;
 }
 ```
