@@ -30,3 +30,4 @@
 [10](https://github.com/YuhichYOC/Memo/wiki/memo-20190311-take03)  
 [11](https://github.com/YuhichYOC/Memo/wiki/memo-20190312-take01)  
 [12](https://github.com/YuhichYOC/Memo/wiki/memo-20190312-take04)  
+[うんこスクリプト山盛りドメイン](https://github.com/YuhichYOC/Memo/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88)  
