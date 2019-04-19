@@ -5,6 +5,7 @@
 *.codezine.jp
 *.extendoffice.com
 *.geocities.co.jp
+*.hamachan.info
 *.hatena.ne.jp
 *.hatenablog.com
 *.itmedia.co.jp
