@@ -8,6 +8,7 @@
 *.hatena.ne.jp
 *.hatenablog.com
 *.itmedia.co.jp
+*.microsoft.com
 *.nikkeibp.co.jp
 *.php.net
 *.qiita.com
