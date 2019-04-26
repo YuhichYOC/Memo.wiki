@@ -3,6 +3,7 @@
 *.atmarkit.co.jp
 *.bunshun.jp
 *.codezine.jp
+*.dekiru.net
 *.extendoffice.com
 *.geocities.co.jp
 *.hamachan.info
