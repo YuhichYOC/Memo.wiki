@@ -10,6 +10,7 @@
 *.hatena.ne.jp
 *.hatenablog.com
 *.itmedia.co.jp
+*.kokodane.com
 *.microsoft.com
 *.nikkeibp.co.jp
 *.php.net
