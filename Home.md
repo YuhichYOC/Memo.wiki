@@ -30,5 +30,5 @@
 [10](https://github.com/YuhichYOC/Memo/wiki/memo-20190311-take03)  
 [11](https://github.com/YuhichYOC/Memo/wiki/memo-20190312-take01)  
 [12](https://github.com/YuhichYOC/Memo/wiki/memo-20190312-take04)  
-[うんこスクリプト山盛りドメイン](https://github.com/YuhichYOC/Memo/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88)  
+[うんこスクリプト山盛りドメイン](https://github.com/YuhichYOC/Memo/wiki/%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%82%92%E6%AE%BA%E3%81%97%E3%81%AB%E3%81%8B%E3%81%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%A6%E3%83%B3%E3%82%B3%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%9F%E3%81%A1)  
 [13](https://github.com/YuhichYOC/Memo/wiki/20190419-wsf)  
