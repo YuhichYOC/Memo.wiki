@@ -1,6 +1,8 @@
 ## 目次
 ### SonarQube
 [SonarQube インストール](https://github.com/YuhichYOC/Memo/wiki/SonarQube-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%83%A1%E3%83%A2)  
+### MySQL  
+[MySQL ( Ubuntu18.04 ) インストール](https://github.com/YuhichYOC/Memo/wiki/MySQL-(-Ubuntu18.04-)-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)  
 ### javascript
 [算数オブジェクト・Ajax](https://github.com/YuhichYOC/Memo/wiki/javascript-%E3%81%AE%E8%A9%A6%E3%81%97%E6%9B%B8%E3%81%8D)  
 [ローカルのテキストファイルを読み込む](https://github.com/YuhichYOC/Memo/wiki/javascript-%E8%A9%A62)  
