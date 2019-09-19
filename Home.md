@@ -17,6 +17,7 @@
 [Range 内のセルを列挙するクラス](https://github.com/YuhichYOC/Memo/wiki/RangeEnumerator)  
 [シートを列挙するクラス](https://github.com/YuhichYOC/Memo/wiki/SheetEnumerator)  
 [右にはみ出た文字列を非表示にする⇔再表示する](https://github.com/YuhichYOC/Memo/wiki/RCut)  
+[構造化例外](https://github.com/YuhichYOC/Memo/wiki/StructuredException)  
 #### レイアウト  
 [右方向空白セルを値のコピーで埋める⇔値のコピーを削除](https://github.com/YuhichYOC/Memo/wiki/HRepeater)  
 [下方向空白セルを値のコピーで埋める⇔値のコピーを削除](https://github.com/YuhichYOC/Memo/wiki/VRepeater)  
@@ -25,6 +26,7 @@
 #### 部品  
 [Grep](https://github.com/YuhichYOC/Memo/wiki/Grep)  
 [ファイル読み込み](https://github.com/YuhichYOC/Memo/wiki/TextFileReader)  
+[全シートでカーソルを左上へ](https://github.com/YuhichYOC/Memo/wiki/FocusA1)  
 #### 例  
 [Grep 使用例](https://github.com/YuhichYOC/Memo/wiki/Grep-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
 [TextFileReader 使用例](https://github.com/YuhichYOC/Memo/wiki/TextFileReader-%E4%BD%BF%E7%94%A8%E4%BE%8B)  
