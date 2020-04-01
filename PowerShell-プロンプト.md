@@ -1,5 +1,5 @@
-MyDocuments に WindowsPowerShell ディレクトリを作成
-Microsoft.PowerShell_profile.ps1
+MyDocuments に WindowsPowerShell ディレクトリを作成  
+Microsoft.PowerShell_profile.ps1  
 
 ```bash
 function global:prompt {
